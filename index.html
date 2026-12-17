@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Afya Nzuri - thoughtfully selected wellness, personal care, and everyday health essentials."
+    />
+    <title>Afya Nzuri | Everyday Wellness</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2318322a'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia' font-size='38' fill='white'%3EA%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      <p>Free delivery on orders over KSh 3,000</p>
+      <button class="announcement-close" type="button" aria-label="Close announcement">&times;</button>
+    </div>
+
+    <header class="header">
+      <a class="brand" href="#" aria-label="Afya Nzuri home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>AFYA NZURI</span>
+      </a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a class="active" href="#shop">Shop</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">Our story</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button" id="searchToggle" type="button" aria-label="Search products">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="6.5"></circle>
+            <path d="m16 16 4 4"></path>
+          </svg>
+        </button>
+        <button class="cart-button" id="cartToggle" type="button" aria-label="Open shopping cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 5h2l2.2 9.2a2 2 0 0 0 2 1.5h6.9a2 2 0 0 0 2-1.6L20 8H7"></path>
+            <circle cx="10" cy="20" r="1"></circle>
+            <circle cx="18" cy="20" r="1"></circle>
+          </svg>
+          <span>Cart</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Wellness, made simple</p>
+          <h1>Good care for every day.</h1>
+          <p class="hero-description">
+            Thoughtfully selected essentials to help you feel comfortable,
+            confident, and cared for.
+          </p>
+          <a class="primary-button" href="#shop">Shop essentials <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <div class="hero-visual" aria-label="Afya Nzuri wellness products">
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+          <div class="product-bottle bottle-back">
+            <span class="bottle-label">AFYA<br />NZURI</span>
+          </div>
+          <div class="product-bottle bottle-front">
+            <span class="bottle-cap"></span>
+            <span class="bottle-label">DAILY<br /><strong>CARE</strong></span>
+          </div>
+          <div class="hero-product-card">
+            <span class="leaf-icon" aria-hidden="true">&#10047;</span>
+            <div>
+              <strong>Gentle care</strong>
+              <span>Everyday essentials</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="category-strip" id="categories" aria-label="Shop by category">
+        <button class="category-card active" type="button" data-category="All">
+          <span class="category-icon category-all" aria-hidden="true">&#10022;</span>
+          <span><strong>All products</strong><small>View everything</small></span>
+        </button>
+        <button class="category-card" type="button" data-category="Medical Equipment">
+          <span class="category-icon" aria-hidden="true">&#9824;</span>
+          <span><strong>Medical equipment</strong><small>Diagnostics & monitoring</small></span>
+        </button>
+        <button class="category-card" type="button" data-category="Medical Consumables">
+          <span class="category-icon" aria-hidden="true">&#9672;</span>
+          <span><strong>Medical consumables</strong><small>Gloves, dressings & tubes</small></span>
+        </button>
+        <button class="category-card" type="button" data-category="Hospital Furniture">
+          <span class="category-icon" aria-hidden="true">&#9635;</span>
+          <span><strong>Hospital furniture</strong><small>Beds, chairs & storage</small></span>
+        </button>
+        <button class="category-card" type="button" data-category="Lab & Diagnostics">
+          <span class="category-icon" aria-hidden="true">&#9906;</span>
+          <span><strong>Lab &amp; diagnostics</strong><small>Testing equipment & supplies</small></span>
+        </button>
+        <button class="category-card" type="button" data-category="Emergency & Theatre">
+          <span class="category-icon" aria-hidden="true">&#9889;</span>
+          <span><strong>Emergency &amp; theatre</strong><small>Resuscitation & surgery</small></span>
+        </button>
+      </section>
+
+      <section class="shop-section" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">The everyday collection</p>
+            <h2>Made for daily life</h2>
+          </div>
+          <div class="search-wrap" id="searchWrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="m16 16 4 4"></path>
+            </svg>
+            <input id="searchInput" type="search" placeholder="Search products" aria-label="Search products" />
+          </div>
+        </div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      </section>
+
+      <section class="story-section" id="about">
+        <div class="story-card">
+          <p class="eyebrow">Our promise</p>
+          <h2>Care that feels considered.</h2>
+          <p>
+            We bring together dependable, affordable essentials from
+            trusted suppliers, so looking after yourself and your family feels simple.
+          </p>
+          <a href="#shop">Explore the shop <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <div class="promise-grid">
+          <article><strong>01</strong><h3>Trusted quality</h3><p>Every item is selected with care.</p></article>
+          <article><strong>02</strong><h3>Fair prices</h3><p>Good essentials should feel accessible.</p></article>
+          <article><strong>03</strong><h3>Easy support</h3><p>Helpful service from a real team.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand brand-footer" href="#"><span class="brand-mark">A</span><span>AFYA NZURI</span></a>
+      <p>Everyday wellness, simply delivered.</p>
+      <p>&copy; <span id="year"></span> Afya Nzuri</p>
+    </footer>
+
+    <div class="cart-overlay" id="cartOverlay" hidden></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+      <div class="cart-header">
+        <h2>Your cart <span id="drawerCount">(0)</span></h2>
+        <button class="icon-button" id="cartClose" type="button" aria-label="Close cart">&times;</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer" id="cartFooter">
+        <div class="cart-total"><span>Subtotal</span><strong id="cartTotal">KSh 0</strong></div>
+        <button class="checkout-button" id="checkoutButton" type="button">Order via WhatsApp</button>
+      </div>
+    </aside>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <a
+      class="whatsapp-button"
+      href="https://wa.me/254796384362?text=Hello%20Afya%20Nzuri%2C%20I%27d%20like%20to%20ask%20about%20your%20products."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Contact Afya Nzuri on WhatsApp"
+    >
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M16 3.2A12.6 12.6 0 0 0 5.2 22.3L3.5 28.5l6.3-1.6A12.6 12.6 0 1 0 16 3.2Z"></path>
+        <path d="M12.1 10.1c-.3-.7-.6-.7-.9-.7h-.8c-.3 0-.8.1-1.2.6s-1.6 1.6-1.6 3.8 1.7 4.4 1.9 4.7 3.3 5.2 8.1 7c4 1.5 4.8 1.2 5.7 1.1s2.9-1.2 3.3-2.4.4-2.2.3-2.4-.4-.4-.8-.6l-3.1-1.5c-.4-.2-.7-.2-1 .2s-1.2 1.5-1.5 1.8-.5.3-.9.1a12.8 12.8 0 0 1-3.8-2.3 14.1 14.1 0 0 1-2.6-3.2c-.3-.5 0-.7.2-.9l.7-.8c.2-.3.3-.5.5-.8s.1-.6 0-.8l-1.4-3.3Z"></path>
+      </svg>
+      <span>Chat with us</span>
+    </a>
+    <script src="script.js"></script>
+  </body>
+</html>
